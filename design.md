@@ -10,7 +10,8 @@ The regional analysis library supports the structural and spatial analysis of re
 - import from BEA 
 	- [input-output tables](https://www.bea.gov/industry/input-output-accounts-data)
 	- [pybea](https://github.com/davidrpugh/pyBEA/blob/master/examples/user-guide.ipynb)
-- import from [OECD](http://www.oecd.org/sti/ind/input-outputtables.htm)
+- import from OECD
+	- [io tables](http://www.oecd.org/sti/ind/input-outputtables.htm)
 
 ## analytics
 
