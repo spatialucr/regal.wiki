@@ -28,3 +28,5 @@ The regional analysis library supports the structural and spatial analysis of re
 
 - mapping
 - industrial change over time
+- network visualizations (representing flows)
+- treemaps of industries
