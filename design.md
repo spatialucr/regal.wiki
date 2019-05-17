@@ -13,13 +13,15 @@ The regional analysis library supports the structural and spatial analysis of re
 
 ## analytics
 
-- structural
+- industrial structure
 	- input-output
 	- ecosystem services impact
+	- labor market effects
 
-- spatial
+- [spatial structure](https://www.jstor.org/stable/2564805)
 	- shift-share
 	- herfindahl indices
+	- spatial mismatch
 
 
 ## viz
