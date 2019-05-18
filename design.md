@@ -12,6 +12,7 @@ The regional analysis library supports the structural and spatial analysis of re
 	- [pybea](https://github.com/davidrpugh/pyBEA/blob/master/examples/user-guide.ipynb)
 - import from OECD
 	- [io tables](http://www.oecd.org/sti/ind/input-outputtables.htm)
+	- world [io tables](https://stats.oecd.org/Index.aspx?DataSetCode=IOTSI4_2018)
 - import from [world IO tables](http://www.wiod.org/database/wiots16)
 
 ## analytics
