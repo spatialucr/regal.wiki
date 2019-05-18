@@ -10,8 +10,8 @@ The regional analysis library supports the structural and spatial analysis of re
 - import from BEA ([available datasets](https://www.bea.gov/open-data))
 	- [input-output tables](https://www.bea.gov/industry/input-output-accounts-data)
 	- [pybea](https://github.com/davidrpugh/pyBEA/blob/master/examples/user-guide.ipynb)
-	- local employment totals
-	- local income
+	- local county-level employment totals
+	- local county-level income
 - import from OECD
 	- [io tables](http://www.oecd.org/sti/ind/input-outputtables.htm)
 	- world [io tables](https://stats.oecd.org/Index.aspx?DataSetCode=IOTSI4_2018)
